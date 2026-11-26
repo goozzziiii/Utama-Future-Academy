@@ -28,9 +28,9 @@
                     },
                     colors: {
                         navy: {
-                            800: '#162F54',
-                            900: '#0F223D',
-                            950: '#091527',
+                            800: '#163160',
+                            900: '#0B213F',
+                            950: '#071529',
                         },
                         gold: {
                             400: '#E5A93C',
@@ -39,7 +39,7 @@
                         }
                     },
                     boxShadow: {
-                        'soft': '0 10px 40px -10px rgba(15, 34, 61, 0.08)',
+                        'soft': '0 10px 40px -10px rgba(15, 35, 71, 0.08)',
                         'gold': '0 10px 25px -5px rgba(217, 155, 38, 0.35)',
                     }
                 }
@@ -50,14 +50,10 @@
     <style>
         /* Custom subtle animations and utilities */
         .hero-pattern {
-            background-color: #0F223D;
-            background-image: radial-gradient(rgba(217, 155, 38, 0.12) 1px, transparent 1px), radial-gradient(rgba(255, 255, 255, 0.05) 1px, #0F223D 1px);
+            background-color: #0B213F;
+            background-image: radial-gradient(rgba(217, 155, 38, 0.12) 1px, transparent 1px), radial-gradient(rgba(255, 255, 255, 0.05) 1px, #0B213F 1px);
             background-size: 40px 40px;
             background-position: 0 0, 20px 20px;
-        }
-        
-        .tab-indicator {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .fade-in-up {
@@ -101,23 +97,23 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 
-                <!-- Brand Logo (Custom SVG Emblem without UFA text) -->
+                <!-- Brand Logo (Custom SVG Emblem without text/acronyms) -->
                 <a href="#beranda" class="flex items-center gap-3.5 group focus:outline-none">
                     <!-- Custom Shield-Star-Book SVG Emblem -->
                     <div class="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
                         <svg viewBox="0 0 120 136" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm">
                             <!-- Outer Navy Shield -->
-                            <path d="M60 4L112 24V66C112 98.5 89.8 122.3 60 132C30.2 122.3 8 98.5 8 66V24L60 4Z" fill="#0F223D"/>
+                            <path d="M60 4L112 24V66C112 98.5 89.8 122.3 60 132C30.2 122.3 8 98.5 8 66V24L60 4Z" fill="#0B213F"/>
                             <!-- Inner Gold Shield Trim -->
                             <path d="M60 12L104 29V66C104 93.8 85.1 114.5 60 123.2C34.9 114.5 16 93.8 16 66V29L60 12Z" stroke="#D99B26" stroke-width="4.5"/>
                             <!-- Gold Accent Wing Behind Star -->
                             <path d="M32 54L60 42L88 54L80 72H40L32 54Z" fill="#D99B26"/>
                             <!-- White Five-Pointed Star -->
-                            <path d="M60 24L67.4 44.5H89L71.5 57.2L78.2 77.7L60 65L41.8 77.7L48.5 57.2L31 44.5H52.6L60 24Z" fill="#FFFFFF" stroke="#0F223D" stroke-width="2.5" stroke-linejoin="round"/>
-                     ADMIN_WA_NUMBER       <!-- Open Academic Book Base -->
-                            <path d="M60 76C49 71 36 72 27 76V101C36 97 49 96 60 102C71 96 84 97 93 101V76C84 72 71 71 60 76Z" fill="#FFFFFF" stroke="#0F223D" stroke-width="2.5" stroke-linejoin="round"/>
+                            <path d="M60 24L67.4 44.5H89L71.5 57.2L78.2 77.7L60 65L41.8 77.7L48.5 57.2L31 44.5H52.6L60 24Z" fill="#FFFFFF" stroke="#0B213F" stroke-width="2.5" stroke-linejoin="round"/>
+                            <!-- Open Academic Book Base -->
+                            <path d="M60 76C49 71 36 72 27 76V101C36 97 49 96 60 102C71 96 84 97 93 101V76C84 72 71 71 60 76Z" fill="#FFFFFF" stroke="#0B213F" stroke-width="2.5" stroke-linejoin="round"/>
                             <!-- Book Center Spine & Pages Detail -->
-                            <path d="M60 76V102" stroke="#0F223D" stroke-width="2.5" stroke-linecap="round"/>
+                            <path d="M60 76V102" stroke="#0B213F" stroke-width="2.5" stroke-linecap="round"/>
                             <path d="M35 83C42 81 49 81.5 54 84" stroke="#D99B26" stroke-width="2.2" stroke-linecap="round"/>
                             <path d="M85 83C78 81 71 81.5 66 84" stroke="#D99B26" stroke-width="2.2" stroke-linecap="round"/>
                         </svg>
@@ -133,11 +129,15 @@
                 </a>
 
                 <!-- Desktop Navigation Links -->
-                <nav class="hidden lg:flex items-center gap-8">
+                <nav class="hidden lg:flex items-center gap-7">
                     <a href="#beranda" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Beranda</a>
-                    <a href="#program" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Program Belajar</a>
+                    <a href="#program" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Program</a>
+                    <a href="#tryout-gratis" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy-900 bg-gold-500/15 hover:bg-gold-500/25 border border-gold-500/40 px-3.5 py-1.5 rounded-lg transition-colors">
+                        <span class="w-2 h-2 rounded-full bg-gold-500 animate-ping"></span>
+                        <span>Try Out Gratis</span>
+                    </a>
                     <a href="#keunggulan" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Keunggulan</a>
-                    <a href="#paket" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Paket & Biaya</a>
+                    <a href="#paket" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">Paket</a>
                     <a href="#faq" class="text-sm font-semibold text-slate-600 hover:text-navy-900 transition-colors">FAQ</a>
                 </nav>
 
@@ -163,13 +163,17 @@
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
             <a href="#beranda" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Beranda</a>
             <a href="#program" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Program Belajar</a>
+            <a href="#tryout-gratis" class="mobile-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-navy-900 bg-gold-500/15 border border-gold-500/30">
+                <span>Try Out Gratis (CAT Online)</span>
+                <span class="text-xs uppercase bg-gold-500 text-navy-950 px-2 py-0.5 rounded-md font-extrabold">30 Soal</span>
+            </a>
             <a href="#keunggulan" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Keunggulan Kami</a>
-            <a href="#paket" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Paket & Biaya</a>
+            <a href="#paket" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Paket Belajar</a>
             <a href="#faq" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-navy-900">Tanya Jawab (FAQ)</a>
             <div class="pt-3 px-2">
                 <button onclick="openWhatsAppModal('Konsultasi Pendaftaran Siswa Baru')" class="w-full flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-600 text-navy-950 font-bold py-3.5 px-5 rounded-xl shadow-gold transition-all">
                     <i data-lucide="message-circle" class="w-5 h-5"></i>
-                    <span>Daftar / Tanya Admin WA</span>
+                    <span>Konsultasi Gratis via WA</span>
                 </button>
             </div>
         </div>
@@ -201,34 +205,34 @@
 
                     <!-- Subheadline -->
                     <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
-                        Akademi persiapan terpadu untuk seleksi <strong class="text-white font-semibold">Akpol, Akmil, Sekolah Kedinasan, CPNS</strong>, hingga pendalaman akademik sekolah. Dibimbing langsung oleh mentor spesialis dengan kurikulum terukur dan simulasi ujian berbasis CAT.
+                        Akademi persiapan terpadu untuk seleksi <strong class="text-white font-semibold">Akpol, Akmil, Sekolah Kedinasan, CPNS</strong>, hingga pendalaman akademik & les privat sekolah. Dibimbing langsung oleh mentor spesialis dengan kurikulum terukur dan simulasi ujian berbasis CAT.
                     </p>
 
                     <!-- Dual CTA Buttons -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
-                        <a href="#program" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-base px-7 py-4 rounded-xl shadow-gold transition-all duration-200 hover:-translate-y-0.5">
-                            <span>Jelajahi Program</span>
-                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        <a href="#tryout-gratis" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-base px-7 py-4 rounded-xl shadow-gold transition-all duration-200 hover:-translate-y-0.5">
+                            <i data-lucide="play-circle" class="w-5 h-5"></i>
+                            <span>Coba Try Out Gratis</span>
                         </a>
                         <button onclick="openWhatsAppModal('Konsultasi Penempatan Kelas & Jadwal')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base px-7 py-4 rounded-xl backdrop-blur-sm transition-all duration-200 cursor-pointer">
-                            <i data-lucide="phone-call" class="w-5 h-5 text-gold-400"></i>
-                            <span>Konsultasi Gratis</span>
+                            <i data-lucide="message-circle" class="w-5 h-5 text-gold-400"></i>
+                            <span>Tanya Admin via WhatsApp</span>
                         </button>
                     </div>
 
-                    <!-- Key Academy Metrics -->
-                    <div class="grid grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-white/10 max-w-xl mx-auto lg:mx-0">
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">100%</div>
-                            <div class="text-xs sm:text-sm text-slate-300 mt-1">Kurikulum Terkini & Berbasis CAT</div>
+                    <!-- 3 Key Highlight Stats -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-white/10 max-w-2xl mx-auto lg:mx-0">
+                        <div class="flex sm:block items-center justify-between bg-white/5 sm:bg-transparent px-4 py-3 sm:p-0 rounded-xl">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-gold-400">Mentor Spesialis</div>
+                            <div class="text-xs sm:text-sm text-slate-300 sm:mt-1">Pengajar Ahli Seleksi & Eksakta</div>
                         </div>
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">1 : 8</div>
-                            <div class="text-xs sm:text-sm text-slate-300 mt-1">Rasio Kelas Fokus & Intensif</div>
+                        <div class="flex sm:block items-center justify-between bg-white/5 sm:bg-transparent px-4 py-3 sm:p-0 rounded-xl">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-white">Simulasi CAT</div>
+                            <div class="text-xs sm:text-sm text-slate-300 sm:mt-1">Tryout Real-Time Standar BKN</div>
                         </div>
-                        <div>
-                            <div class="font-display font-extrabold text-2xl sm:text-3xl text-gold-400">3 Jalur</div>
-                            <div class="text-xs sm:text-sm text-slate-300 mt-1">TNI/Polri, Kedinasan & Akademik</div>
+                        <div class="flex sm:block items-center justify-between bg-white/5 sm:bg-transparent px-4 py-3 sm:p-0 rounded-xl">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-gold-400">Offline & Online</div>
+                            <div class="text-xs sm:text-sm text-slate-300 sm:mt-1">Bandung & Seluruh Indonesia</div>
                         </div>
                     </div>
                 </div>
@@ -315,25 +319,163 @@
 
             <!-- Interactive Category Filter Buttons -->
             <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-12" role="tablist" aria-label="Kategori Program Belajar">
-                <button type="button" onclick="filterPrograms('tni-polri')" id="tab-tni-polri" class="program-tab active-tab px-5 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 flex items-center gap-2 bg-navy-900 text-white shadow-md cursor-pointer">
+                <button type="button" onclick="filterPrograms('tni-polri')" id="tab-tni-polri" class="program-tab px-5 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 flex items-center gap-2 bg-navy-900 text-white shadow-md cursor-pointer">
                     <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
-                    <span>TNI & Polri (Akpol, Akmil, Bintara)</span>
+                    <span>TNI & Polri</span>
                 </button>
                 <button type="button" onclick="filterPrograms('kedinasan-cpns')" id="tab-kedinasan-cpns" class="program-tab px-5 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 flex items-center gap-2 bg-white text-slate-600 hover:text-navy-900 border border-slate-200 cursor-pointer">
                     <i data-lucide="landmark" class="w-4 h-4 text-gold-500"></i>
-                    <span>Sekolah Kedinasan & CPNS</span>
+                    <span>Kedinasan & CPNS</span>
                 </button>
-                <button type="button" onclick="filterPrograms('akademik-umum')" id="tab-akademik-umum" class="program-tab px-5 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 flex items-center gap-2 bg-white text-slate-600 hover:text-navy-900 border border-slate-200 cursor-pointer">
+                <button type="button" onclick="filterPrograms('akademik-privat')" id="tab-akademik-privat" class="program-tab px-5 py-3.5 rounded-xl text-sm sm:text-base font-bold transition-all duration-200 flex items-center gap-2 bg-white text-slate-600 hover:text-navy-900 border border-slate-200 cursor-pointer">
                     <i data-lucide="book-open" class="w-4 h-4 text-gold-500"></i>
-                    <span>Akademik & Privat Umum (SMA/UTBK)</span>
+                    <span>Akademik & Privat</span>
                 </button>
             </div>
 
-            <!-- Program Cards Container (Rendered dynamically via JS for snappy transitions) -->
+            <!-- Program Cards Container (Rendered dynamically via JS) -->
             <div id="program-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
                 <!-- Populated by JavaScript -->
             </div>
 
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3B. FREE TRY OUT CAT ONLINE SECTION (30 QUESTIONS / 3 CATEGORIES)     -->
+    <!-- ===================================================================== -->
+    <section id="tryout-gratis" class="py-20 lg:py-24 bg-navy-900 text-white relative overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-gold-400 bg-gold-500/15 border border-gold-500/30 px-4 py-1.5 rounded-full mb-4">
+                    <i data-lucide="laptop" class="w-4 h-4"></i>
+                    <span>Simulasi CAT Gratis</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight mb-4">
+                    Uji Kemampuanmu Lewat Try Out Gratis
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Rasakan langsung pengalaman mengerjakan soal seleksi berbasis waktu nyata. Pilih kategori ujian di bawah ini (masing-masing 10 soal terkurasi lengkap dengan pembahasan otomatis).
+                </p>
+            </div>
+
+            <!-- 3 Category Launch Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                
+                <!-- Card 1: TNI & Polri -->
+                <div class="bg-navy-800/80 border border-white/15 hover:border-gold-400/70 rounded-2xl p-7 backdrop-blur-sm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+                                <i data-lucide="shield" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold bg-white/10 text-gold-300 px-3 py-1 rounded-full">10 Soal • 12 Menit</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-white mb-2">
+                            TNI & Polri (Akpol, Akmil, Bintara)
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Simulasi gabungan Wawasan Kebangsaan & Sejarah TNI-Polri, Akademik Matematika/Fisika dasar, serta Psikotes Penalaran Logis.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-300 mb-7 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Pengetahuan Umum & Sejarah TNI/Polri</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Akademik Matematika & Fisika Dasar</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Psikotes Kecerdasan & Penalaran Logis</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="startTryOut('tni-polri')" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm shadow-gold transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i data-lucide="play" class="w-4 h-4"></i>
+                        <span>Mulai Try Out TNI & Polri</span>
+                    </button>
+                </div>
+
+                <!-- Card 2: Sekolah Kedinasan & CPNS -->
+                <div class="bg-navy-800/80 border border-white/15 hover:border-gold-400/70 rounded-2xl p-7 backdrop-blur-sm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+                                <i data-lucide="landmark" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold bg-white/10 text-gold-300 px-3 py-1 rounded-full">10 Soal • 12 Menit</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-white mb-2">
+                            Sekolah Kedinasan & CPNS
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Simulasi Seleksi Kompetensi Dasar (SKD) standar CAT BKN mencakup TWK, TIU (deret, silogisme, kuantitatif), dan TKP.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-300 mb-7 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>TWK (Pilar Negara, UUD 1945 & Integritas)</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>TIU (Deret Angka, Silogisme & Kuantitatif)</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>TKP (Pelayanan Publik & Jejaring Kerja)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="startTryOut('kedinasan-cpns')" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm shadow-gold transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i data-lucide="play" class="w-4 h-4"></i>
+                        <span>Mulai Try Out Sekdin & CPNS</span>
+                    </button>
+                </div>
+
+                <!-- Card 3: Akademik & Privat Umum (SMA/UTBK) -->
+                <div class="bg-navy-800/80 border border-white/15 hover:border-gold-400/70 rounded-2xl p-7 backdrop-blur-sm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+                                <i data-lucide="book-open-check" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold bg-white/10 text-gold-300 px-3 py-1 rounded-full">10 Soal • 15 Menit</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-white mb-2">
+                            Akademik & Privat Umum (SMA/UTBK)
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Uji pemahaman penalaran kuantitatif, penalaran umum UTBK-SNBT, serta konsep inti Kimia dan Fisika tingkat SMA.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-300 mb-7 border-t border-white/10 pt-4">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Penalaran Matematika & Kuantitatif UTBK</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Penalaran Umum & Literasi Analitis</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 flex-shrink-0"></i>
+                                <span>Kimia & Fisika Dasar SMA</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="startTryOut('akademik-privat')" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm shadow-gold transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i data-lucide="play" class="w-4 h-4"></i>
+                        <span>Mulai Try Out SMA & UTBK</span>
+                    </button>
+                </div>
+
+            </div>
         </div>
     </section>
 
@@ -369,7 +511,7 @@
                         Mentor Spesialis & Berpengalaman
                     </h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        Dibimbing langsung oleh pengajar ahli di bidang Matematika, Kimia, Fisika, Psikotes, dan Wawasan Kebangsaan yang memahami karakteristik soal seleksi.
+                        Dibimbing langsung oleh pengajar ahli di bidang Matematika, Kimia, Fisika, Bahasa Inggris, Psikotes, dan Wawasan Kebangsaan yang memahami karakter soal seleksi.
                     </p>
                 </div>
 
@@ -379,7 +521,7 @@
                         <i data-lucide="monitor-check" class="w-7 h-7"></i>
                     </div>
                     <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
-                        Simulasi Ujian Real-Time (CAT)
+                        Simulasi Ujian Real-Time CAT
                     </h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
                         Latihan tryout menggunakan sistem Computer Assisted Test (CAT) dengan manajemen waktu ketat agar siswa terbiasa menghadapi tekanan ujian asli.
@@ -395,7 +537,7 @@
                         Laporan Evaluasi Berkala
                     </h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        Setiap hasil latihan dan tryout dianalisis per sub-materi untuk melihat kelemahan siswa, dilengkapi laporan transparan bagi orang tua.
+                        Setiap hasil latihan dan tryout dianalisis per sub-materi untuk memetakan progres siswa, dilengkapi laporan evaluasi berkala bagi orang tua.
                     </p>
                 </div>
 
@@ -405,7 +547,7 @@
                         <i data-lucide="calendar-clock" class="w-7 h-7"></i>
                     </div>
                     <h3 class="font-display font-bold text-xl text-navy-900 mb-3">
-                        Kelas Fleksibel Offline & Online
+                        Jadwal Fleksibel Offline & Online
                     </h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
                         Tersedia pilihan belajar tatap muka (Bandung & sekitarnya) maupun kelas interaktif daring untuk menjangkau calon peserta dari seluruh Indonesia.
@@ -428,7 +570,7 @@
                     Pilihan Skema Belajar
                 </span>
                 <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 tracking-tight mb-4">
-                    Paket Bimbingan Fleksibel
+                    Paket Belajar Terstruktur
                 </h2>
                 <p class="text-slate-600 text-base sm:text-lg">
                     Sesuaikan intensitas belajar dengan target waktu ujian dan kebutuhan pendampingan masing-masing siswa.
@@ -438,14 +580,14 @@
             <!-- 3 Package Cards -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
                 
-                <!-- Package 1: Reguler -->
+                <!-- Package 1: Kelas Reguler -->
                 <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-soft flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Skema Dasar</span>
                             <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Kelompok Kecil</span>
                         </div>
-                        <h3 class="font-display font-extrabold text-2xl text-navy-900 mb-2">Paket Reguler</h3>
+                        <h3 class="font-display font-extrabold text-2xl text-navy-900 mb-2">Kelas Reguler</h3>
                         <p class="text-slate-600 text-sm mb-6">
                             Ideal untuk siswa yang mempersiapkan diri dari jauh hari dengan jadwal rutin mingguan.
                         </p>
@@ -466,7 +608,7 @@
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-500 flex-shrink-0"></i>
-                                <span>Grup diskusi & tanya jawab PR bersama tutor</span>
+                                <span>Grup diskusi & tanya jawab tugas bersama tutor</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-500 flex-shrink-0"></i>
@@ -475,8 +617,8 @@
                         </ul>
                     </div>
 
-                    <button onclick="openWhatsAppModal('Info Biaya & Jadwal Paket Reguler')" class="w-full py-3.5 px-5 rounded-xl border-2 border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Tanya Rincian Biaya</span>
+                    <button onclick="openWhatsAppModal('Pendaftaran Paket Kelas Reguler')" class="w-full py-3.5 px-5 rounded-xl border-2 border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Daftar Kelas Reguler</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
                 </div>
@@ -493,7 +635,7 @@
                             <span class="text-xs font-bold uppercase tracking-wider text-gold-400">Kejar Target Seleksi</span>
                             <span class="px-3 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-semibold">Maks. 8 Siswa</span>
                         </div>
-                        <h3 class="font-display font-extrabold text-2xl text-white mb-2">Paket Intensif Fokus</h3>
+                        <h3 class="font-display font-extrabold text-2xl text-white mb-2">Intensif Fokus</h3>
                         <p class="text-slate-300 text-sm mb-6">
                             Program akselerasi penuh untuk persiapan menjelang tes seleksi Akpol, Akmil, Kedinasan, atau CPNS.
                         </p>
@@ -506,7 +648,7 @@
                         <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 flex-shrink-0"></i>
-                                <span>Semua fasilitas Paket Reguler + Bank Soal Prediksi</span>
+                                <span>Semua fasilitas Kelas Reguler + Bank Soal Prediksi</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 flex-shrink-0"></i>
@@ -533,14 +675,14 @@
                     </button>
                 </div>
 
-                <!-- Package 3: Privat 1-on-1 -->
+                <!-- Package 3: Privat Eksklusif -->
                 <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-soft flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Eksklusif Personal</span>
                             <span class="px-3 py-1 rounded-full bg-navy-900/10 text-navy-900 text-xs font-semibold">1 Siswa : 1 Mentor</span>
                         </div>
-                        <h3 class="font-display font-extrabold text-2xl text-navy-900 mb-2">Paket Privat 1-on-1</h3>
+                        <h3 class="font-display font-extrabold text-2xl text-navy-900 mb-2">Privat Eksklusif</h3>
                         <p class="text-slate-600 text-sm mb-6">
                             Perhatian penuh dari pengajar spesialis dengan jadwal dan materi yang disesuaikan 100% dengan siswa.
                         </p>
@@ -557,7 +699,7 @@
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-500 flex-shrink-0"></i>
-                                <span>Guru bisa datang ke rumah (Area Bandung) atau via Zoom/Meet</span>
+                                <span>Guru datang ke rumah (Area Bandung) atau via Zoom/Meet</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-500 flex-shrink-0"></i>
@@ -570,8 +712,8 @@
                         </ul>
                     </div>
 
-                    <button onclick="openWhatsAppModal('Info Paket Privat 1-on-1')" class="w-full py-3.5 px-5 rounded-xl border-2 border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Atur Jadwal Privat</span>
+                    <button onclick="openWhatsAppModal('Pendaftaran Paket Privat Eksklusif')" class="w-full py-3.5 px-5 rounded-xl border-2 border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Daftar Privat Eksklusif</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
                 </div>
@@ -594,7 +736,7 @@
                     Pertanyaan yang Sering Diajukan
                 </h2>
                 <p class="text-slate-600 text-base">
-                    Informasi seputar sistem belajar, lokasi kelas, dan pendaftaran di Utama Future Academy.
+                    Informasi seputar jadwal kelas, lokasi bimbingan offline/online, kelas percobaan, dan sistem pembayaran.
                 </p>
             </div>
 
@@ -605,14 +747,14 @@
                 <div class="accordion-item active border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden transition-colors">
                     <button type="button" onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer">
                         <span class="font-display font-bold text-base sm:text-lg text-navy-900">
-                            Apakah siswa di luar Kota Bandung bisa mengikuti bimbingan?
+                            Bagaimana sistem lokasi belajar untuk kelas Offline dan Online?
                         </span>
                         <i data-lucide="chevron-down" class="accordion-icon w-5 h-5 text-gold-600 flex-shrink-0 transition-transform duration-300"></i>
                     </button>
                     <div class="accordion-content">
                         <div class="accordion-inner">
                             <p class="px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3.5">
-                                Sangat bisa. Selain kelas tatap muka (offline) untuk wilayah Bandung dan sekitarnya, Utama Future Academy membuka <strong>Kelas Interaktif Online</strong> secara live (bukan sekadar video rekaman) lengkap dengan akses platform Tryout CAT berbasis web yang dapat diakses dari seluruh Indonesia.
+                                Untuk wilayah <strong>Bandung dan sekitarnya</strong>, tersedia kelas tatap muka (Offline) baik di ruang belajar maupun kunjungan guru privat ke rumah. Bagi peserta dari <strong>seluruh Indonesia</strong>, tersedia Kelas Interaktif Online secara live via Zoom/Google Meet lengkap dengan platform Tryout CAT berbasis web.
                             </p>
                         </div>
                     </div>
@@ -622,14 +764,14 @@
                 <div class="accordion-item border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden transition-colors">
                     <button type="button" onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer">
                         <span class="font-display font-bold text-base sm:text-lg text-navy-900">
-                            Materi apa saja yang diajarkan untuk persiapan Akpol, Akmil, dan Bintara?
+                            Apakah tersedia jadwal fleksibel bagi siswa sekolah atau pekerja?
                         </span>
                         <i data-lucide="chevron-down" class="accordion-icon w-5 h-5 text-gold-600 flex-shrink-0 transition-transform duration-300"></i>
                     </button>
                     <div class="accordion-content">
                         <div class="accordion-inner">
                             <p class="px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3.5">
-                                Kami fokus pada pendalaman <strong>Tes Akademik</strong> (Matematika, IPA/Fisika/Kimia, Bahasa Inggris, Wawasan Kebangsaan, dan Pengetahuan Umum) serta <strong>Tes Psikologi</strong> (Kecerdasan, Kepribadian, dan Kecermatan/Pauli-Kraepelin) sesuai standar seleksi penerimaan terbaru.
+                                Ya, jadwal kelas dapat disesuaikan dengan aktivitas peserta—mulai dari sesi sore sepulang sekolah, sesi malam, hingga kelas khusus akhir pekan (Sabtu–Minggu) bagi mahasiswa atau peserta CPNS yang sudah bekerja.
                             </p>
                         </div>
                     </div>
@@ -639,14 +781,14 @@
                 <div class="accordion-item border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden transition-colors">
                     <button type="button" onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer">
                         <span class="font-display font-bold text-base sm:text-lg text-navy-900">
-                            Bagaimana jika siswa masih duduk di bangku kelas 10 atau 11 SMA?
+                            Apakah calon siswa bisa mengikuti sesi konsultasi atau kelas percobaan (trial)?
                         </span>
                         <i data-lucide="chevron-down" class="accordion-icon w-5 h-5 text-gold-600 flex-shrink-0 transition-transform duration-300"></i>
                     </button>
                     <div class="accordion-content">
                         <div class="accordion-inner">
                             <p class="px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3.5">
-                                Justru persiapan sejak kelas 10 atau 11 sangat disarankan karena nilai rapor sekolah menjadi salah satu syarat penting. Siswa dapat mengambil <strong>Program Akademik & Privat Umum</strong> untuk mendongkrak nilai rapor sekaligus mencicil dasar materi kedinasan atau TNI/Polri.
+                                Tentu. Kami menyediakan sesi konsultasi akademik gratis dan tes diagnostik awal agar siswa dan orang tua dapat merasakan langsung metode pengajaran mentor kami sebelum menentukan paket belajar yang diambil.
                             </p>
                         </div>
                     </div>
@@ -656,14 +798,14 @@
                 <div class="accordion-item border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden transition-colors">
                     <button type="button" onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer">
                         <span class="font-display font-bold text-base sm:text-lg text-navy-900">
-                            Apakah tersedia sesi konsultasi atau tes penempatan sebelum mendaftar?
+                            Bagaimana mekanisme pendaftaran dan pembayaran biaya bimbingan?
                         </span>
                         <i data-lucide="chevron-down" class="accordion-icon w-5 h-5 text-gold-600 flex-shrink-0 transition-transform duration-300"></i>
                     </button>
                     <div class="accordion-content">
                         <div class="accordion-inner">
                             <p class="px-6 pb-5 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3.5">
-                                Ya, kami menyediakan sesi konsultasi gratis bagi orang tua dan calon siswa untuk memetakan target jurusan/instansi serta merekomendasikan skema belajar yang paling efektif sesuai sisa waktu menuju ujian.
+                                Pendaftaran dapat dilakukan langsung melalui formulir WhatsApp di halaman ini. Pembayaran biaya bimbingan dapat dilakukan secara lunas maupun bertahap (angsuran) sesuai durasi program yang dipilih.
                             </p>
                         </div>
                     </div>
@@ -703,12 +845,12 @@
                     <div class="flex items-center gap-3.5 mb-5">
                         <div class="w-11 h-11 flex-shrink-0">
                             <svg viewBox="0 0 120 136" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
-                                <path d="M60 4L112 24V66C112 98.5 89.8 122.3 60 132C30.2 122.3 8 98.5 8 66V24L60 4Z" fill="#162F54"/>
+                                <path d="M60 4L112 24V66C112 98.5 89.8 122.3 60 132C30.2 122.3 8 98.5 8 66V24L60 4Z" fill="#163160"/>
                                 <path d="M60 12L104 29V66C104 93.8 85.1 114.5 60 123.2C34.9 114.5 16 93.8 16 66V29L60 12Z" stroke="#D99B26" stroke-width="4.5"/>
                                 <path d="M32 54L60 42L88 54L80 72H40L32 54Z" fill="#D99B26"/>
                                 <path d="M60 24L67.4 44.5H89L71.5 57.2L78.2 77.7L60 65L41.8 77.7L48.5 57.2L31 44.5H52.6L60 24Z" fill="#FFFFFF"/>
                                 <path d="M60 76C49 71 36 72 27 76V101C36 97 49 96 60 102C71 96 84 97 93 101V76C84 72 71 71 60 76Z" fill="#FFFFFF"/>
-                                <path d="M60 76V102" stroke="#0F223D" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M60 76V102" stroke="#0B213F" stroke-width="2.5" stroke-linecap="round"/>
                             </svg>
                         </div>
                         <div>
@@ -720,15 +862,15 @@
                         Lembaga bimbingan belajar dan akademi persiapan seleksi Akpol, Akmil, Sekolah Kedinasan, CPNS, serta bimbingan akademik umum dengan pendekatan terukur dan berintegritas.
                     </p>
                     <div class="flex items-center gap-3">
+                        <a href="https://wa.me/6289525084045" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Utama Future Academy" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </a>
+                        <a href="mailto:tufatulmaidah12@gmail.com" aria-label="Email Utama Future Academy" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </a>
                         <a href="#beranda" aria-label="Instagram Utama Future Academy" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
                             <i data-lucide="instagram" class="w-5 h-5"></i>
                         </a>
-                        <a href="#beranda" aria-label="YouTube Utama Future Academy" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors">
-                            <i data-lucide="youtube" class="w-5 h-5"></i>
-                        </a>
-                        <button onclick="openWhatsAppModal('Pertanyaan Umum')" aria-label="WhatsApp Utama Future Academy" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors cursor-pointer">
-                            <i data-lucide="message-circle" class="w-5 h-5"></i>
-                        </button>
                     </div>
                 </div>
 
@@ -736,29 +878,39 @@
                 <div class="lg:col-span-3">
                     <h4 class="font-display font-bold text-white text-base mb-4">Program Unggulan</h4>
                     <ul class="space-y-3 text-sm text-slate-400">
-                        <li><a href="#program" onclick="filterPrograms('tni-polri')" class="hover:text-gold-400 transition-colors">Persiapan Akademik & Psikotes Akpol</a></li>
-                        <li><a href="#program" onclick="filterPrograms('tni-polri')" class="hover:text-gold-400 transition-colors">Persiapan Taruna Akmil & Bintara</a></li>
-                        <li><a href="#program" onclick="filterPrograms('kedinasan-cpns')" class="hover:text-gold-400 transition-colors">Bimbel SKD Sekolah Kedinasan (CAT)</a></li>
-                        <li><a href="#program" onclick="filterPrograms('kedinasan-cpns')" class="hover:text-gold-400 transition-colors">Intensif CPNS (TWK, TIU, TKP)</a></li>
-                        <li><a href="#program" onclick="filterPrograms('akademik-umum')" class="hover:text-gold-400 transition-colors">Privat Eksakta SMA & UTBK-SNBT</a></li>
+                        <li><a href="#program" onclick="filterPrograms('tni-polri')" class="hover:text-gold-400 transition-colors">Persiapan Akpol & Akmil</a></li>
+                        <li><a href="#program" onclick="filterPrograms('tni-polri')" class="hover:text-gold-400 transition-colors">Intensif Bintara TNI & Polri</a></li>
+                        <li><a href="#program" onclick="filterPrograms('kedinasan-cpns')" class="hover:text-gold-400 transition-colors">Bimbel SKD Kedinasan (STIN, IPDN, STAN)</a></li>
+                        <li><a href="#program" onclick="filterPrograms('kedinasan-cpns')" class="hover:text-gold-400 transition-colors">Intensif CPNS & PPPK (CAT)</a></li>
+                        <li><a href="#program" onclick="filterPrograms('akademik-privat')" class="hover:text-gold-400 transition-colors">Privat SMA/UTBK & Eksakta</a></li>
                     </ul>
                 </div>
 
-                <!-- Operational Info -->
+                <!-- Contact & Operational Info -->
                 <div class="lg:col-span-4">
-                    <h4 class="font-display font-bold text-white text-base mb-4">Informasi Operasional</h4>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Kontak & Operasional</h4>
                     <ul class="space-y-3.5 text-sm text-slate-400">
                         <li class="flex items-start gap-3">
-                            <i data-lucide="map-pin" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
-                            <span><strong class="text-slate-200">Pusat Operasional:</strong> Kota Bandung, Jawa Barat & Kelas Online Nasional</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="clock" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
-                            <span><strong class="text-slate-200">Jam Layanan Admin:</strong> Senin – Sabtu, 08.00 – 20.00 WIB</span>
+                            <i data-lucide="phone" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
+                            <div>
+                                <span class="block text-slate-200 font-semibold">WhatsApp Admin:</span>
+                                <a href="https://wa.me/6289525084045" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:underline font-medium">
+                                    0895-2508-4045
+                                </a>
+                            </div>
                         </li>
                         <li class="flex items-start gap-3">
                             <i data-lucide="mail" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
-                            <span>admisi@utamafutureacademy.id</span>
+                            <div>
+                                <span class="block text-slate-200 font-semibold">Email Resmi:</span>
+                                <a href="mailto:tufatulmaidah12@gmail.com" class="hover:text-gold-400 transition-colors break-all">
+                                    tufatulmaidah12@gmail.com
+                                </a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-gold-400 flex-shrink-0 mt-0.5"></i>
+                            <span><strong class="text-slate-200">Area Layanan:</strong> Kota Bandung (Offline) & Seluruh Indonesia (Online)</span>
                         </li>
                     </ul>
                 </div>
@@ -774,18 +926,219 @@
     </footer>
 
     <!-- ===================================================================== -->
+    <!-- INTERACTIVE CAT TRY OUT MODAL (SIMULATOR & RESULTS REVIEW)            -->
+    <!-- ===================================================================== -->
+    <div id="tryout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-4 bg-navy-950/85 backdrop-blur-md">
+        <div class="bg-white rounded-2xl max-w-4xl w-full shadow-2xl border border-slate-200 flex flex-col max-h-[94vh] overflow-hidden fade-in-up">
+            
+            <!-- Modal Header -->
+            <div class="bg-navy-900 text-white px-5 py-4 flex items-center justify-between border-b border-white/10 flex-shrink-0">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-gold-500/20 border border-gold-500/40 text-gold-400 flex items-center justify-center">
+                        <i data-lucide="monitor-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <span class="text-[11px] uppercase tracking-wider font-bold text-gold-400 block">Simulasi CAT Online</span>
+                        <h3 id="tryout-modal-title" class="font-display font-bold text-sm sm:text-base text-white">Try Out Gratis</h3>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <!-- Countdown Timer Badge -->
+                    <div id="tryout-timer-box" class="flex items-center gap-2 bg-navy-800 border border-gold-500/40 px-3 py-1.5 rounded-xl text-gold-400 font-mono font-bold text-sm">
+                        <i data-lucide="clock" class="w-4 h-4"></i>
+                        <span id="tryout-timer">12:00</span>
+                    </div>
+                    <button onclick="requestCloseTryOut()" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors cursor-pointer" title="Tutup Simulasi">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Exit Confirmation Banner (In-Modal, No window.confirm) -->
+            <div id="tryout-exit-confirm" class="hidden bg-amber-50 border-b border-amber-200 px-5 py-3 flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0">
+                <p class="text-xs sm:text-sm font-semibold text-amber-900">
+                    Yakin ingin keluar dari sesi Try Out ini? Progres jawaban saat ini tidak akan tersimpan.
+                </p>
+                <div class="flex items-center gap-2">
+                    <button onclick="cancelCloseTryOut()" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50 cursor-pointer">
+                        Lanjut Mengerjakan
+                    </button>
+                    <button onclick="forceCloseTryOut()" class="px-3 py-1.5 rounded-lg bg-red-600 text-white text-xs font-bold hover:bg-red-700 cursor-pointer">
+                        Ya, Keluar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Submit Confirmation Banner (In-Modal, No window.confirm) -->
+            <div id="tryout-submit-confirm" class="hidden bg-navy-900/5 border-b border-navy-900/15 px-5 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0">
+                <p id="tryout-submit-warning-text" class="text-xs sm:text-sm font-semibold text-navy-900">
+                    Selesaikan ujian dan lihat hasil serta pembahasan sekarang?
+                </p>
+                <div class="flex items-center gap-2">
+                    <button onclick="cancelSubmitTryOut()" class="px-3.5 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50 cursor-pointer">
+                        Cek Lagi
+                    </button>
+                    <button onclick="finishTryOut()" class="px-4 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 cursor-pointer">
+                        Kumpulkan & Lihat Skor
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Exam Workspace -->
+            <div id="tryout-exam-body" class="flex-1 overflow-y-auto p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6">
+                
+                <!-- Question & Options Area -->
+                <div class="lg:col-span-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span id="tryout-question-number" class="inline-flex items-center px-3 py-1 rounded-lg bg-navy-900 text-white font-display font-bold text-xs">
+                                Soal 1 dari 10
+                            </span>
+                            <span id="tryout-subtopic-badge" class="text-xs font-bold text-gold-600 bg-gold-500/10 px-3 py-1 rounded-full">
+                                Sub-Materi
+                            </span>
+                        </div>
+
+                        <!-- Question Text -->
+                        <div id="tryout-question-text" class="text-slate-800 font-medium text-base sm:text-lg leading-relaxed mb-6 bg-slate-50 p-4 sm:p-5 rounded-xl border border-slate-200/80">
+                            Memuat soal...
+                        </div>
+
+                        <!-- Options List -->
+                        <div id="tryout-options-container" class="space-y-3">
+                            <!-- Injected via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Previous / Next Controls -->
+                    <div class="flex items-center justify-between gap-3 pt-6 mt-6 border-t border-slate-200">
+                        <button id="tryout-prev-btn" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 font-bold text-sm inline-flex items-center gap-1.5 disabled:opacity-40 disabled:pointer-events-none cursor-pointer">
+                            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                            <span>Sebelumnya</span>
+                        </button>
+
+                        <button id="tryout-next-btn" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                            <span>Selanjutnya</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Sidebar: Question Navigator Grid -->
+                <div class="lg:col-span-4 bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-display font-bold text-sm text-navy-900">Navigasi Nomor Soal</h4>
+                            <span id="tryout-answered-count" class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">0/10 Terjawab</span>
+                        </div>
+
+                        <div id="tryout-nav-grid" class="grid grid-cols-5 gap-2 mb-5">
+                            <!-- 1..10 Buttons injected via JS -->
+                        </div>
+
+                        <div class="space-y-1.5 text-xs text-slate-600 border-t border-slate-200 pt-3">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-navy-900 inline-block"></span>
+                                <span>Sedang dibuka</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-emerald-600 inline-block"></span>
+                                <span>Sudah dijawab</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span>
+                                <span>Belum dijawab</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="requestSubmitTryOut()" class="mt-6 w-full py-3.5 px-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm shadow-gold transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i data-lucide="check-circle" class="w-4 h-4"></i>
+                        <span>Selesai & Lihat Nilai</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Results & Detailed Explanations View (Hidden until finished) -->
+            <div id="tryout-result-body" class="hidden flex-1 overflow-y-auto p-5 sm:p-8 space-y-7">
+                
+                <!-- Score Summary Card -->
+                <div class="bg-gradient-to-br from-navy-900 to-navy-800 text-white rounded-2xl p-6 sm:p-8 shadow-lg">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div class="text-center md:text-left">
+                            <span class="inline-block text-xs font-bold uppercase tracking-wider text-gold-400 bg-gold-500/15 px-3 py-1 rounded-full mb-2">
+                                Hasil Evaluasi Try Out
+                            </span>
+                            <h4 id="result-category-title" class="font-display font-extrabold text-xl sm:text-2xl text-white mb-1">
+                                Kategori Try Out
+                            </h4>
+                            <p id="result-feedback-text" class="text-slate-300 text-sm max-w-lg">
+                                Evaluasi skor dan pembahasan lengkap tersedia di bawah ini.
+                            </p>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-navy-950/60 border border-white/10 px-6 py-4 rounded-2xl">
+                            <div class="text-center">
+                                <div class="text-xs text-slate-400 uppercase font-bold">Skor Akhir</div>
+                                <div id="result-score-value" class="font-display font-extrabold text-4xl text-gold-400">0</div>
+                            </div>
+                            <div class="h-10 w-px bg-white/15"></div>
+                            <div class="text-xs space-y-1">
+                                <div class="text-emerald-400 font-bold">Benar: <span id="result-correct-count">0</span> / 10</div>
+                                <div class="text-rose-400 font-bold">Salah/Kosong: <span id="result-wrong-count">0</span> / 10</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct WhatsApp Consultation CTA with Score -->
+                    <div class="mt-6 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="text-xs sm:text-sm text-slate-200 text-center sm:text-left">
+                            Ingin tahu strategi menaikkan skor dan rekomendasi kelas yang paling pas?
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
+                            <button onclick="retakeCurrentTryOut()" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                                <span>Ulangi Try Out</span>
+                            </button>
+                            <button onclick="consultTryOutResultWA()" class="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs sm:text-sm shadow-md inline-flex items-center gap-2 cursor-pointer">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>Konsultasikan Hasil Try Out via WhatsApp</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed Answer Key & Explanations -->
+                <div>
+                    <h4 class="font-display font-extrabold text-lg sm:text-xl text-navy-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="file-check-2" class="w-5 h-5 text-gold-500"></i>
+                        <span>Kunci Jawaban & Pembahasan Lengkap</span>
+                    </h4>
+                    <div id="result-explanations-list" class="space-y-4">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
     <!-- INTERACTIVE WHATSAPP REGISTRATION MODAL                               -->
     <!-- ===================================================================== -->
     <div id="wa-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm transition-opacity">
-        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 transform transition-all fade-in-up">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 transform transition-all fade-in-up max-h-[92vh] overflow-y-auto">
             <div class="flex items-center justify-between mb-4">
                 <div class="flex items-center gap-2.5">
                     <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center">
                         <i data-lucide="message-circle" class="w-6 h-6"></i>
                     </div>
                     <div>
-                        <h3 class="font-display font-bold text-lg text-navy-900">Hubungi Admin Akademi</h3>
-                        <p class="text-xs text-slate-500">Respon cepat via WhatsApp</p>
+                        <h3 class="font-display font-bold text-lg text-navy-900">Pendaftaran & Konsultasi</h3>
+                        <p class="text-xs text-slate-500">Terhubung langsung ke WhatsApp Admin</p>
                     </div>
                 </div>
                 <button onclick="closeWhatsAppModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer">
@@ -795,27 +1148,31 @@
 
             <form id="wa-form" onsubmit="submitWhatsAppForm(event)" class="space-y-4">
                 <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Program / Keperluan</label>
-                    <input type="text" id="wa-program-input" readonly class="w-full px-3.5 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-semibold text-navy-900 focus:outline-none">
-                </div>
-
-                <div>
-                    <label for="wa-student-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Nama Calon Siswa / Orang Tua</label>
+                    <label for="wa-student-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Nama Lengkap Calon Siswa</label>
                     <input type="text" id="wa-student-name" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-800 focus:outline-none focus:border-navy-900">
                 </div>
 
                 <div>
-                    <label for="wa-mode-select" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Pilihan Metode Belajar</label>
+                    <label for="wa-program-input" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Program Tujuan</label>
+                    <input type="text" id="wa-program-input" required class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-navy-900 focus:outline-none focus:border-navy-900">
+                </div>
+
+                <div>
+                    <label for="wa-mode-select" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Metode Kelas</label>
                     <select id="wa-mode-select" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-800 focus:outline-none focus:border-navy-900">
-                        <option value="Offline (Bandung & Sekitarnya)">Offline (Bandung & Sekitarnya)</option>
-                        <option value="Online Interaktif (Seluruh Indonesia)">Online Interaktif (Seluruh Indonesia)</option>
-                        <option value="Privat 1-on-1">Privat 1-on-1</option>
+                        <option value="Offline Bandung">Offline Bandung</option>
+                        <option value="Online Nasional">Online Nasional</option>
                     </select>
+                </div>
+
+                <div>
+                    <label for="wa-notes-input" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Catatan Tambahan (Opsional)</label>
+                    <textarea id="wa-notes-input" rows="2" placeholder="Contoh: Kelas 12 SMA, ingin fokus Matematika & Psikotes" class="w-full px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-sm text-slate-800 focus:outline-none focus:border-navy-900"></textarea>
                 </div>
 
                 <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
                     <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-md transition-colors flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Lanjut ke WhatsApp</span>
+                        <span>Kirim ke WhatsApp</span>
                         <i data-lucide="external-link" class="w-4 h-4"></i>
                     </button>
                     <button type="button" onclick="copyMessageTemplate()" class="px-4 py-3.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-sm flex items-center justify-center gap-1.5 cursor-pointer" title="Salin format pesan">
@@ -844,285 +1201,698 @@
         document.getElementById('current-year').textContent = new Date().getFullYear();
 
         // ---------------------------------------------------------------------
-        // Program Data Structure
+        // Official Academy Contact Constants
         // ---------------------------------------------------------------------
-        const programsData = {
-            'tni-polri': [
-                {
-                    badge: 'Jalur Perwira',
-                    title: 'Persiapan Akpol & Akmil',
-                    desc: 'Program komprehensif untuk calon taruna Akademi Kepolisian dan Akademi Militer dengan pendalaman materi akademik & psikotes.',
-                    syllabus: [
-                        'Matematika, IPA (Fisika & Kimia), Bahasa Inggris',
-                        'Wawasan Kebangsaan & Pengetahuan Umum Terkini',
-                        'Psikotes Kecerdasan, Kepribadian & Kecermatan',
-                        'Simulasi CAT berkala & evaluasi skor tiap pekan'
-                    ],
-                    tag: 'Favorit Taruna'
-                },
-                {
-                    badge: 'Jalur Bintara & Tamtama',
-                    title: 'Intensif Bintara Polri & TNI',
-                    desc: 'Fokus melatih kecepatan dan ketepatan pengerjaan soal akademik serta ketahanan psikologi tes kecermatan.',
-                    syllabus: [
-                        'Drilling Soal Tes Kecermatan (Angka/Huruf/Simbol Hilang)',
-                        'Matematika Dasar, Penalaran Numerik & Bahasa Indonesia',
-                        'Pengetahuan Umum Kepolisian / Ketahanan Nasional',
-                        'Tryout sistem gugur & manajemen waktu ujian'
-                    ],
-                    tag: 'Fokus Kecepatan'
-                },
-                {
-                    badge: 'Pendampingan Khusus',
-                    title: 'Klinik Akademik & Psikologi TNI/Polri',
-                    desc: 'Kelas penguatan khusus bagi peserta yang ingin memperbaiki skor pada sub-tes tertentu menjelang pendaftaran.',
-                    syllabus: [
-                        'Analisis kelemahan nilai dari riwayat tes sebelumnya',
-                        'Strategi pengerjaan soal eksakta tanpa rumus panjang',
-                        'Simulasi wawancara & pendampingan mental',
-                        'Jadwal fleksibel menyesuaikan latihan fisik siswa'
-                    ],
-                    tag: 'Kelas Terarah'
-                }
-            ],
-            'kedinasan-cpns': [
-                {
-                    badge: 'PTK & Sekdin',
-                    title: 'Persiapan Sekolah Kedinasan',
-                    desc: 'Bimbingan intensif menembus passing grade & perankingan SKD untuk PKN STAN, IPDN, STIS, STIN, Poltekip/Poltekim, & Kemenhub.',
-                    syllabus: [
-                        'TWK (Nasionalisme, Pilar Negara, Integritas, Bahasa)',
-                        'TIU (Silogisme, Analitis, Numerik, Figural)',
-                        'TKP (Pelayanan Publik, Jejaring Kerja, Anti Radikalisme)',
-                        'Tryout CAT Nasional & pemetaan passing grade instansi'
-                    ],
-                    tag: 'Target Passing Grade'
-                },
-                {
-                    badge: 'Seleksi ASN',
-                    title: 'Intensif CPNS & PPPK (SKD - SKB)',
-                    desc: 'Dirancang untuk mahasiswa tingkat akhir dan fresh graduate dengan metode belajar efisien di sela kesibukan.',
-                    syllabus: [
-                        'Bedah kisi-kisi soal HOTS SKD CPNS terbaru',
-                        'Trik menjawab TKP skor maksimal (poin 5) secara logis',
-                        'Latihan soal TIU hitungan cepat & deret angka',
-                        'Simulasi CAT berbasis waktu nyata (100 menit / 110 soal)'
-                    ],
-                    tag: 'Jadwal Malam / Akhir Pekan'
-                },
-                {
-                    badge: 'Drilling CAT',
-                    title: 'Paket Tryout & Bedah Soal SKD',
-                    desc: 'Program khusus latihan intensif berbasis soal-soal prediktif beserta pembahasan tuntas bersama mentor.',
-                    syllabus: [
-                        '15x Paket Simulasi CAT Standar BKN',
-                        'Sesi pembahasan live setiap selesai tryout',
-                        'Rapor grafik perkembangan skor TWK, TIU, dan TKP',
-                        'Konsultasi strategi pemilihan formasi minim saingan'
-                    ],
-                    tag: 'Latihan Intensif'
-                }
-            ],
-            'akademik-umum': [
-                {
-                    badge: 'Tingkat SMA / MA',
-                    title: 'Pendalaman Eksakta (Matematika, Fisika, Kimia)',
-                    desc: 'Membangun pemahaman konsep dasar yang kuat untuk mendongkrak nilai rapor semester dan persiapan ujian sekolah.',
-                    syllabus: [
-                        'Penjelasan konsep dari dasar hingga soal tingkat lanjut',
-                        'Bimbingan tugas sekolah, persiapan PTS, PAS & SAS',
-                        'Latihan soal terstruktur per bab materi kurikulum',
-                        'Pendekatan belajar sabar, interaktif, dan mudah dipahami'
-                    ],
-                    tag: 'Bangun Pondasi'
-                },
-                {
-                    badge: 'Masuk PTN',
-                    title: 'Persiapan UTBK - SNBT',
-                    desc: 'Fokus pada kemampuan penalaran umum, kuantitatif, dan literasi untuk menembus Perguruan Tinggi Negeri impian.',
-                    syllabus: [
-                        'Penalaran Umum & Pengetahuan Kuantitatif',
-                        'Penalaran Matematika & Pemahaman Bacaan',
-                        'Literasi Bahasa Indonesia & Bahasa Inggris',
-                        'Tryout IRT (Item Response Theory) & rasionalisasi jurusan'
-                    ],
-                    tag: 'Fokus Penalaran'
-                },
-                {
-                    badge: '1-on-1 Mentoring',
-                    title: 'Les Privat Semua Mata Pelajaran',
-                    desc: 'Bimbingan belajar privat (guru datang ke rumah area Bandung atau online) dengan jadwal yang menyesuaikan siswa.',
-                    syllabus: [
-                        'Jenjang SD, SMP, hingga SMA (Kurikulum Merdeka / Nasional)',
-                        'Fokus 1 siswa 1 pengajar untuk hasil maksimal',
-                        'Laporan perkembangan belajar langsung kepada orang tua',
-                        'Bebas pilih fokus mata pelajaran sesuai kebutuhan'
-                    ],
-                    tag: 'Jadwal Fleksibel'
-                }
-            ]
+        const ADMIN_WA_NUMBER = "6289525084045";
+        const ADMIN_EMAIL = "tufatulmaidah12@gmail.com";
+
+        // ---------------------------------------------------------------------
+        // 30-Question Try Out Bank (10 Questions per Program Category)
+        // ---------------------------------------------------------------------
+        const tryOutBank = {
+            'tni-polri': {
+                title: 'TNI & Polri (Akpol, Akmil, Bintara)',
+                durationMinutes: 12,
+                questions: [
+                    {
+                        subtopic: 'Wawasan Kebangsaan & Sejarah TNI/Polri',
+                        question: 'Peristiwa bersejarah lahirnya Tentara Nasional Indonesia (TNI) bermula dari pembentukan Badan Keamanan Rakyat (BKR) yang kemudian diresmikan menjadi Tentara Keamanan Rakyat (TKR) pada tanggal...',
+                        options: [
+                            '17 Agustus 1945',
+                            '22 Agustus 1945',
+                            '5 Oktober 1945',
+                            '10 November 1945'
+                        ],
+                        answer: 2,
+                        explanation: 'Tentara Keamanan Rakyat (TKR) resmi dibentuk pada tanggal 5 Oktober 1945 melalui Maklumat Pemerintah, yang kemudian diperingati setiap tahun sebagai Hari Lahir TNI.'
+                    },
+                    {
+                        subtopic: 'Wawasan Kebangsaan & Kepolisian',
+                        question: 'Tribrata merupakan pedoman hidup bagi setiap anggota Kepolisian Negara Republik Indonesia. Salah satu butir utama Tribrata menegaskan bahwa insan Bhayangkara berbakti kepada...',
+                        options: [
+                            'Nusa dan Bangsa dengan penuh ketakwaan terhadap Tuhan Yang Maha Esa',
+                            'Kepentingan golongan dan pimpinan kesatuan di atas segalanya',
+                            'Aturan adat istiadat daerah penugasan masing-masing',
+                            'Kebijakan politik luar negeri bebas aktif semata'
+                        ],
+                        answer: 0,
+                        explanation: 'Butir pertama Tribrata Polri berbunyi: "Berbakti kepada nusa dan bangsa dengan penuh ketakwaan terhadap Tuhan Yang Maha Esa."'
+                    },
+                    {
+                        subtopic: 'Wawasan Kebangsaan',
+                        question: 'Dalam sistem pertahanan dan keamanan negara Indonesia menurut Pasal 30 ayat (2) UUD 1945, sistem yang digunakan adalah Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dengan TNI dan Polri sebagai...',
+                        options: [
+                            'Kekuatan cadangan dan pendukung',
+                            'Kekuatan utama, sedangkan rakyat sebagai kekuatan pendukung',
+                            'Pengawas kebijakan luar negeri',
+                            'Kekuatan tunggal tanpa melibatkan komponen bangsa lain'
+                        ],
+                        answer: 1,
+                        explanation: 'Pasal 30 ayat (2) UUD 1945 menyatakan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui Sishankamrata oleh TNI dan Kepolisian Negara RI sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.'
+                    },
+                    {
+                        subtopic: 'Akademik Matematika Dasar',
+                        question: 'Sebuah peleton calon taruna menempuh lari lintas alam sejauh 12 km. Jika 4 km pertama ditempuh dalam waktu 20 menit, dan sisa jaraknya ditempuh dengan kecepatan rata-rata 16 km/jam, berapa total waktu tempuh seluruhnya?',
+                        options: [
+                            '45 menit',
+                            '50 menit',
+                            '55 menit',
+                            '60 menit'
+                        ],
+                        answer: 1,
+                        explanation: 'Sisa jarak = 12 km - 4 km = 8 km. Waktu tempuh sisa jarak = 8 km / 16 km/jam = 0,5 jam = 30 menit. Total waktu = 20 menit + 30 menit = 50 menit.'
+                    },
+                    {
+                        subtopic: 'Akademik Matematika Dasar',
+                        question: 'Jika nilai 2x + 3y = 19 dan x - y = 2, maka nilai dari 4x - y adalah...',
+                        options: [
+                            '14',
+                            '15',
+                            '17',
+                            '19'
+                        ],
+                        answer: 2,
+                        explanation: 'Dari x - y = 2 diperoleh x = y + 2. Substitusi ke 2(y + 2) + 3y = 19 => 5y + 4 = 19 => 5y = 15 => y = 3, sehingga x = 5. Maka 4x - y = 4(5) - 3 = 20 - 3 = 17.'
+                    },
+                    {
+                        subtopic: 'Akademik Fisika Dasar',
+                        question: 'Sebuah peluru ditembakkan vertikal ke atas dengan kecepatan awal 40 m/s. Jika percepatan gravitasi g = 10 m/s², ketinggian maksimum yang dicapai peluru tersebut adalah...',
+                        options: [
+                            '40 meter',
+                            '60 meter',
+                            '80 meter',
+                            '120 meter'
+                        ],
+                        answer: 2,
+                        explanation: 'Pada titik tertinggi, kecepatan akhir v_t = 0. Menggunakan rumus v_t² = v_0² - 2gh => 0 = 40² - 2(10)h => 20h = 1600 => h = 80 meter.'
+                    },
+                    {
+                        subtopic: 'Akademik Fisika Dasar',
+                        question: 'Dua buah hambatan masing-masing bernilai 6 Ohm dan 3 Ohm dirangkai secara paralel, lalu dihubungkan dengan sumber tegangan 12 Volt. Berapa kuat arus total yang mengalir pada rangkaian?',
+                        options: [
+                            '2 Ampere',
+                            '4 Ampere',
+                            '6 Ampere',
+                            '9 Ampere'
+                        ],
+                        answer: 2,
+                        explanation: 'Hambatan paralel 1/Rp = 1/6 + 1/3 = 3/6 => Rp = 2 Ohm. Kuat arus total I = V / Rp = 12 Volt / 2 Ohm = 6 Ampere.'
+                    },
+                    {
+                        subtopic: 'Psikotes & Penalaran Logis',
+                        question: 'Semua taruna Akademi wajib mengikuti latihan kesamaptaan jasmani. Sebagian mahasiswa peserta seminar adalah taruna Akademi. Kesimpulan yang paling tepat adalah...',
+                        options: [
+                            'Semua mahasiswa peserta seminar wajib mengikuti latihan kesamaptaan jasmani',
+                            'Sebagian mahasiswa peserta seminar wajib mengikuti latihan kesamaptaan jasmani',
+                            'Semua yang mengikuti latihan kesamaptaan jasmani adalah mahasiswa peserta seminar',
+                            'Tidak ada mahasiswa peserta seminar yang mengikuti latihan kesamaptaan jasmani'
+                        ],
+                        answer: 1,
+                        explanation: 'Karena sebagian mahasiswa peserta seminar adalah taruna Akademi, dan seluruh taruna Akademi wajib latihan kesamaptaan, maka sebagian mahasiswa peserta seminar wajib mengikuti latihan kesamaptaan jasmani.'
+                    },
+                    {
+                        subtopic: 'Psikotes Deret & Pola',
+                        question: 'Tentukan angka berikutnya dari pola deret psikotes berikut: 3, 6, 12, 15, 30, 33, ...',
+                        options: [
+                            '36',
+                            '60',
+                            '66',
+                            '69'
+                        ],
+                        answer: 2,
+                        explanation: 'Pola berulang adalah (×2), lalu (+3): 3 × 2 = 6; 6 + 3 = 9 (maaf: 12 -> +3 = 15; ×2 = 30; +3 = 33). Maka langkah berikutnya adalah 33 × 2 = 66.'
+                    },
+                    {
+                        subtopic: 'Psikotes Penalaran Analitis',
+                        question: 'Dalam tes lari, nilai Andi lebih tinggi daripada Budi, tetapi lebih rendah daripada Candra. Nilai Dedi lebih tinggi daripada Candra, sedangkan nilai Eko lebih rendah daripada Budi. Urutan peserta dengan nilai tertinggi ke terendah adalah...',
+                        options: [
+                            'Dedi, Candra, Andi, Budi, Eko',
+                            'Candra, Dedi, Andi, Budi, Eko',
+                            'Dedi, Andi, Candra, Budi, Eko',
+                            'Dedi, Candra, Budi, Andi, Eko'
+                        ],
+                        answer: 0,
+                        explanation: 'Dari pernyataan diperoleh hubungan: Dedi > Candra > Andi > Budi > Eko. Jadi urutan tertinggi ke terendah adalah Dedi, Candra, Andi, Budi, Eko.'
+                    }
+                ]
+            },
+            'kedinasan-cpns': {
+                title: 'Sekolah Kedinasan & CPNS (SKD CAT)',
+                durationMinutes: 12,
+                questions: [
+                    {
+                        subtopic: 'TWK - Pilar Negara',
+                        question: 'Dalam hierarki peraturan perundang-undangan di Indonesia menurut UU No. 12 Tahun 2011, kedudukan Ketetapan Majelis Permusyawaratan Rakyat (Tap MPR) berada tepat di bawah...',
+                        options: [
+                            'Undang-Undang / Perppu',
+                            'Undang-Undang Dasar Negara Republik Indonesia Tahun 1945',
+                            'Peraturan Pemerintah',
+                            'Peraturan Presiden'
+                        ],
+                        answer: 1,
+                        explanation: 'Urutan hierarki peraturan perundang-undangan: (1) UUD NRI Tahun 1945, (2) Ketetapan MPR, (3) UU/Perppu, (4) Peraturan Pemerintah, (5) Peraturan Presiden, (6) Perda Provinsi, (7) Perda Kabupaten/Kota.'
+                    },
+                    {
+                        subtopic: 'TWK - Integritas & Anti Korupsi',
+                        question: 'Seorang aparatur pelayanan perizinan menolak pemberian bingkisan dari pemohon izin meskipun berkas permohonan sudah lengkap dan sesuai prosedur. Sikap ASN tersebut mencerminkan nilai integritas berupa...',
+                        options: [
+                            'Peduli dan kerja keras',
+                            'Jujur dan anti gratifikasi',
+                            'Sederhana dan mandiri',
+                            'Berani mengambil risiko jabatan'
+                        ],
+                        answer: 1,
+                        explanation: 'Menolak pemberian hadiah atau fasilitas yang berhubungan dengan jabatan merupakan wujud nyata integritas jujur serta pencegahan tindak pidana gratifikasi sesuai ketentuan KPK dan UU ASN.'
+                    },
+                    {
+                        subtopic: 'TWK - Nasionalisme & Bahasa Indonesia',
+                        question: 'Manakah di antara kalimat berikut yang penulisannya sesuai dengan kaidah Ejaan Bahasa Indonesia yang Disempurnakan (EYD V)?',
+                        options: [
+                            'Para peserta seleksi diwajibkan membawa fotocopy ijazah yang telah dilegalisir.',
+                            'Para peserta seleksi diwajibkan membawa fotokopi ijazah yang telah dilegalisasi.',
+                            'Para peserta seleksi di wajibkan membawa foto copy ijazah yang telah di legalisir.',
+                            'Para peserta seleksi diwajibkan membawa fotokopiijasah yang telah dilegalisir.'
+                        ],
+                        answer: 1,
+                        explanation: 'Bentuk baku dalam KBBI adalah "fotokopi" (bukan fotocopy) dan "dilegalisasi" (bukan dilegalisir).'
+                    },
+                    {
+                        subtopic: 'TIU - Deret Angka',
+                        question: 'Tentukan dua bilangan berikutnya pada barisan berikut: 4, 5, 8, 13, 20, 29, ..., ...',
+                        options: [
+                            '38, 49',
+                            '40, 53',
+                            '40, 51',
+                            '39, 50'
+                        ],
+                        answer: 1,
+                        explanation: 'Selisih antar suku membentuk barisan bilangan ganjil berurutan: +1, +3, +5, +7, +9. Maka berikutnya +11 (29 + 11 = 40) dan +13 (40 + 13 = 53).'
+                    },
+                    {
+                        subtopic: 'TIU - Silogisme Logis',
+                        question: 'Jika hujan turun deras, maka jalan protokol tergenang air. Hari ini jalan protokol tidak tergenang air. Simpulan yang sah adalah...',
+                        options: [
+                            'Hujan turun rintik-rintik',
+                            'Hari ini hujan tidak turun deras',
+                            'Saluran air bekerja dengan baik',
+                            'Tidak dapat ditarik kesimpulan'
+                        ],
+                        answer: 1,
+                        explanation: 'Menggunakan kaidah Modus Tollens: Premis 1 (P → Q), Premis 2 (~Q), maka kesimpulannya adalah (~P), yaitu "Hari ini hujan tidak turun deras."'
+                    },
+                    {
+                        subtopic: 'TIU - Penalaran Kuantitatif',
+                        question: 'Suatu proyek pembangunan gedung dapat diselesaikan oleh 15 pekerja dalam waktu 24 hari. Jika proyek tersebut harus selesai dalam waktu 18 hari, berapa tambahan pekerja yang diperlukan?',
+                        options: [
+                            '4 pekerja',
+                            '5 pekerja',
+                            '6 pekerja',
+                            '20 pekerja'
+                        ],
+                        answer: 1,
+                        explanation: 'Perbandingan berbalik nilai: 15 × 24 = P × 18 => 360 = 18P => P = 20 pekerja total. Maka tambahan pekerja = 20 - 15 = 5 pekerja.'
+                    },
+                    {
+                        subtopic: 'TIU - Perbandingan Kuantitatif',
+                        question: 'Diketahui X adalah 35% dari 80, dan Y adalah 2/5 dari 75. Hubungan yang tepat antara X dan Y adalah...',
+                        options: [
+                            'X > Y',
+                            'X < Y',
+                            'X = Y',
+                            'X = 2Y'
+                        ],
+                        answer: 1,
+                        explanation: 'X = 0,35 × 80 = 28. Sedangkan Y = (2/5) × 75 = 30. Karena 28 < 30, maka X < Y.'
+                    },
+                    {
+                        subtopic: 'TKP - Pelayanan Publik',
+                        question: 'Saat jam istirahat kantor hampir berakhir, datang seorang warga lansia dari desa terpencil yang kebingungan mengurus dokumen kependudukan dan antrean loket sudah cukup panjang. Sikap paling tepat yang Anda lakukan adalah...',
+                        options: [
+                            'Memintanya datang kembali esok hari pagi-pagi agar mendapat nomor antrean awal',
+                            'Menyapa dengan ramah, membantu mengarahkan alur pengisian formulir, dan mengarahkannya ke loket prioritas lansia',
+                            'Menyuruh petugas keamanan untuk menjelaskannya di luar ruang tunggu',
+                            'Tetap melanjutkan istirahat hingga jam buka loket berbunyi tepat waktu'
+                        ],
+                        answer: 1,
+                        explanation: 'Pada aspek Pelayanan Publik TKP, skor tertinggi (5 poin) diberikan pada sikap proaktif, ramah, solutif, dan memprioritaskan kelompok rentan/lansia sesuai standar layanan.'
+                    },
+                    {
+                        subtopic: 'TKP - Jejaring Kerja & Profesionalisme',
+                        question: 'Anda ditugaskan dalam tim lintas divisi untuk menyusun laporan evaluasi tahunan, namun salah satu rekan tim terlambat mengirimkan data karena kendala teknis. Langkah terbaik Anda adalah...',
+                        options: [
+                            'Melaporkan keterlambatannya langsung kepada atasan agar ia mendapat teguran',
+                            'Menghubunginya secara personal, menanyakan kendala yang dihadapi, dan menawarkan bantuan teknis agar laporan selesai tepat waktu',
+                            'Mengabaikan bagian datanya dan mengumpulkan laporan yang belum lengkap',
+                            'Mengerjakan seluruh bagiannya sendirian tanpa memberi tahu rekan tersebut'
+                        ],
+                        answer: 1,
+                        explanation: 'Aspek Jejaring Kerja menilai kemampuan komunikasi konstruktif, empati profesional, dan kolaborasi aktif demi tercapainya target tim bersama.'
+                    },
+                    {
+                        subtopic: 'TKP - Teknologi Informasi & Komunikasi',
+                        question: 'Instansi tempat Anda bekerja baru saja menerapkan sistem arsip digital berbasis cloud, tetapi beberapa rekan senior merasa kesulitan beradaptasi. Sikap Anda sebagai ASN yang adaptif adalah...',
+                        options: [
+                            'Membiarkan mereka belajar sendiri karena sudah tersedia buku panduan',
+                            'Menginisiasi sesi pendampingan singkat dan membuat panduan ringkas bergambar agar rekan senior mudah menggunakannya',
+                            'Mengusulkan agar sistem kembali menggunakan cara manual berbasis kertas',
+                            'Hanya mengurus pekerjaan bagian Anda sendiri agar tidak terbebani'
+                        ],
+                        answer: 1,
+                        explanation: 'Aspek TIK pada TKP mengutamakan pemanfaatan teknologi untuk efisiensi kerja sekaligus berbagi pengetahuan agar seluruh unit kerja ikut bertransformasi.'
+                    }
+                ]
+            },
+            'akademik-privat': {
+                title: 'Akademik & Privat Umum (SMA / UTBK)',
+                durationMinutes: 15,
+                questions: [
+                    {
+                        subtopic: 'Penalaran Matematika UTBK',
+                        question: 'Sebuah toko memberikan diskon 20% untuk semua jenis buku, lalu memberikan tambahan potongan Rp10.000 bagi pelajar yang menunjukkan kartu siswa. Jika Andi membeli buku seharga Rp150.000 dengan menunjukkan kartu siswa, berapa uang yang harus dibayar Andi?',
+                        options: [
+                            'Rp110.000',
+                            'Rp112.000',
+                            'Rp120.000',
+                            'Rp130.000'
+                        ],
+                        answer: 0,
+                        explanation: 'Harga setelah diskon 20% = 80% × Rp150.000 = Rp120.000. Dikurangi potongan kartu siswa Rp10.000 => Rp120.000 - Rp10.000 = Rp110.000.'
+                    },
+                    {
+                        subtopic: 'Pengetahuan Kuantitatif UTBK',
+                        question: 'Rata-rata nilai ulangan Matematika 14 siswa adalah 75. Jika nilai satu orang siswa susulan digabungkan, rata-ratanya menjadi 76. Berapa nilai siswa susulan tersebut?',
+                        options: [
+                            '85',
+                            '88',
+                            '90',
+                            '92'
+                        ],
+                        answer: 2,
+                        explanation: 'Total nilai 14 siswa = 14 × 75 = 1.050. Total nilai 15 siswa = 15 × 76 = 1.140. Maka nilai siswa susulan = 1.140 - 1.050 = 90.'
+                    },
+                    {
+                        subtopic: 'Penalaran Matematika UTBK',
+                        question: 'Persamaan kuadrat x² - 7x + 12 = 0 memiliki akar-akar x₁ dan x₂. Nilai dari x₁² + x₂² adalah...',
+                        options: [
+                            '13',
+                            '25',
+                            '37',
+                            '49'
+                        ],
+                        answer: 1,
+                        explanation: 'Akar-akar dari x² - 7x + 12 = 0 adalah (x - 3)(x - 4) = 0 => x₁ = 3 dan x₂ = 4. Maka x₁² + x₂² = 3² + 4² = 9 + 16 = 25.'
+                    },
+                    {
+                        subtopic: 'Penalaran Umum & Literasi UTBK',
+                        question: 'Bacaan: "Peningkatan ruang terbuka hijau di kawasan perkotaan terbukti menurunkan suhu udara mikro hingga 2°C sekaligus meningkatkan daya serap air hujan." Simpulan yang paling didukung oleh pernyataan tersebut adalah...',
+                        options: [
+                            'Ruang terbuka hijau merupakan satu-satunya cara mencegah banjir di perkotaan',
+                            'Keberadaan ruang terbuka hijau berkontribusi dalam mitigasi panas dan genangan air kota',
+                            'Semua kota besar pasti mengalami kenaikan suhu udara di atas 2°C setiap tahun',
+                            'Pembangunan gedung bertingkat harus dihentikan sepenuhnya di wilayah perkotaan'
+                        ],
+                        answer: 1,
+                        explanation: 'Pernyataan secara eksplisit menyebutkan dua manfaat ruang terbuka hijau: menurunkan suhu mikro dan meningkatkan daya serap air hujan (mitigasi panas dan genangan).'
+                    },
+                    {
+                        subtopic: 'Penalaran Umum UTBK',
+                        question: 'Jika siswa rutin mengerjakan latihan soal berbasis waktu, maka ketelitian dan manajemen waktunya meningkat. Raka tidak mengalami peningkatan manajemen waktu saat tryout. Simpulan yang logis adalah...',
+                        options: [
+                            'Raka tidak rutin mengerjakan latihan soal berbasis waktu',
+                            'Soal tryout terlalu sulit bagi Raka',
+                            'Raka hanya mengerjakan latihan soal di akhir pekan',
+                            'Ketelitian Raka sudah sangat tinggi sejak awal'
+                        ],
+                        answer: 0,
+                        explanation: 'Berdasarkan aturan kontraposisi (P → Q ekuivalen dengan ~Q → ~P), karena manajemen waktu Raka tidak meningkat (~Q), maka Raka tidak rutin mengerjakan latihan soal berbasis waktu (~P).'
+                    },
+                    {
+                        subtopic: 'Kimia SMA - Stoikiometri',
+                        question: 'Sebanyak 4 gram padatan NaOH (Mr = 40 g/mol) dilarutkan dalam air hingga volume larutan menjadi 500 mL. Berapa kemolaran (M) larutan NaOH tersebut?',
+                        options: [
+                            '0,1 M',
+                            '0,2 M',
+                            '0,4 M',
+                            '0,5 M'
+                        ],
+                        answer: 1,
+                        explanation: 'Mol NaOH (n) = massa / Mr = 4 / 40 = 0,1 mol. Volume V = 500 mL = 0,5 L. Kemolaran M = n / V = 0,1 mol / 0,5 L = 0,2 M.'
+                    },
+                    {
+                        subtopic: 'Kimia SMA - Larutan Asam Basa',
+                        question: 'Berapa nilai pH dari larutan asam kuat HCl dengan konsentrasi 0,001 M?',
+                        options: [
+                            '1',
+                            '2',
+                            '3',
+                            '11'
+                        ],
+                        answer: 2,
+                        explanation: 'HCl adalah asam kuat bervalensi 1, sehingga [H⁺] = M × valensi = 10⁻³ × 1 = 10⁻³ M. Maka pH = -log(10⁻³) = 3.'
+                    },
+                    {
+                        subtopic: 'Kimia SMA - Ikatan Kimia',
+                        question: 'Ikatan kimia yang terbentuk akibat pemakaian bersama pasangan elektron oleh dua atom nonlogam (seperti pada molekul H₂O dan CO₂) disebut ikatan...',
+                        options: [
+                            'Ikatan ion',
+                            'Ikatan kovalen',
+                            'Ikatan logam',
+                            'Gaya van der Waals'
+                        ],
+                        answer: 1,
+                        explanation: 'Ikatan kovalen terjadi antara atom-atom nonlogam melalui penggunaan bersama pasangan elektron untuk mencapai kestabilan konfigurasi elektron.'
+                    },
+                    {
+                        subtopic: 'Fisika SMA - Dinamika Gerak',
+                        question: 'Sebuah balok bermassa 5 kg berada di atas lantai licin dan ditarik oleh gaya mendatar sebesar 20 Newton. Berapa percepatan yang dialami balok tersebut?',
+                        options: [
+                            '2 m/s²',
+                            '4 m/s²',
+                            '5 m/s²',
+                            '100 m/s²'
+                        ],
+                        answer: 1,
+                        explanation: 'Berdasarkan Hukum II Newton: F = m × a => a = F / m = 20 N / 5 kg = 4 m/s².'
+                    },
+                    {
+                        subtopic: 'Fisika SMA - Usaha & Energi',
+                        question: 'Sebuah benda bermassa 2 kg bergerak dengan kecepatan 6 m/s. Energi kinetik yang dimiliki benda tersebut adalah...',
+                        options: [
+                            '12 Joule',
+                            '24 Joule',
+                            '36 Joule',
+                            '72 Joule'
+                        ],
+                        answer: 2,
+                        explanation: 'Energi kinetik Ek = ½ × m × v² = ½ × 2 kg × (6 m/s)² = 1 × 36 = 36 Joule.'
+                    }
+                ]
+            }
         };
 
         // ---------------------------------------------------------------------
-        // Render Program Cards Function
+        // Try Out State & Engine Logic
         // ---------------------------------------------------------------------
-        function filterPrograms(categoryKey) {
-            // Update active tab button styles
-            const tabs = document.querySelectorAll('.program-tab');
-            tabs.forEach(tab => {
-                tab.classList.remove('bg-navy-900', 'text-white', 'shadow-md');
-                tab.classList.add('bg-white', 'text-slate-600', 'border', 'border-slate-200');
-            });
+        let currentTryOutKey = null;
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let timerInterval = null;
+        let remainingSeconds = 0;
+        let isTryOutFinished = false;
+        let lastTryOutResult = null;
 
-            const activeBtn = document.getElementById(`tab-${categoryKey}`);
-            if (activeBtn) {
-                activeBtn.classList.remove('bg-white', 'text-slate-600', 'border', 'border-slate-200');
-                activeBtn.classList.add('bg-navy-900', 'text-white', 'shadow-md');
-            }
+        function startTryOut(categoryKey) {
+            const quiz = tryOutBank[categoryKey];
+            if (!quiz) return;
 
-            // Render cards
-            const container = document.getElementById('program-cards-grid');
-            const items = programsData[categoryKey] || [];
-            
-            container.innerHTML = items.map(item => `
-                <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-soft hover:border-gold-400/70 transition-all duration-300 flex flex-col justify-between fade-in-up">
-                    <div>
-                        <div class="flex items-center justify-between gap-2 mb-4">
-                            <span class="text-xs font-bold uppercase tracking-wider text-gold-600 bg-gold-500/10 px-3 py-1 rounded-full">
-                                ${item.badge}
-                            </span>
-                            <span class="text-xs font-semibold text-slate-500">
-                                ${item.tag}
-                            </span>
-                        </div>
+            currentTryOutKey = categoryKey;
+            currentQuestionIndex = 0;
+            userAnswers = new Array(quiz.questions.length).fill(null);
+            remainingSeconds = quiz.durationMinutes * 60;
+            isTryOutFinished = false;
+            lastTryOutResult = null;
 
-                        <h3 class="font-display font-extrabold text-xl text-navy-900 mb-2.5">
-                            ${item.title}
-                        </h3>
-                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
-                            ${item.desc}
-                        </p>
+            // Reset modal UI states
+            document.getElementById('tryout-modal-title').textContent = quiz.title;
+            document.getElementById('tryout-exit-confirm').classList.add('hidden');
+            document.getElementById('tryout-submit-confirm').classList.add('hidden');
+            document.getElementById('tryout-result-body').classList.add('hidden');
+            document.getElementById('tryout-exam-body').classList.remove('hidden');
+            document.getElementById('tryout-timer-box').classList.remove('hidden');
 
-                        <div class="border-t border-slate-100 pt-4 mb-6">
-                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-3">Fokus Materi:</div>
-                            <ul class="space-y-2.5">
-                                ${item.syllabus.map(point => `
-                                    <li class="flex items-start gap-2.5 text-sm text-slate-700">
-                                        <i data-lucide="check" class="w-4 h-4 text-gold-500 flex-shrink-0 mt-1"></i>
-                                        <span>${point}</span>
-                                    </li>
-                                `).join('')}
-                            </ul>
-                        </div>
-                    </div>
+            const modal = document.getElementById('tryout-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
 
-                    <button onclick="openWhatsAppModal('${item.title}')" class="w-full py-3.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Daftar Program Ini</span>
-                        <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400"></i>
-                    </button>
-                </div>
-            `).join('');
-
-            // Re-initialize Lucide icons for newly injected DOM nodes
+            renderTryOutQuestion();
+            startTimer();
             lucide.createIcons();
         }
 
-        // Initial render on page load
-        document.addEventListener('DOMContentLoaded', () => {
-            filterPrograms('tni-polri');
-        });
+        function startTimer() {
+            clearInterval(timerInterval);
+            updateTimerDisplay();
 
-        // ---------------------------------------------------------------------
-        // Mobile Hamburger Menu Logic
-        // ---------------------------------------------------------------------
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const menuIconOpen = document.getElementById('menu-icon-open');
-        const menuIconClose = document.getElementById('menu-icon-close');
+            timerInterval = setInterval(() => {
+                remainingSeconds--;
+                updateTimerDisplay();
 
-        mobileMenuBtn.addEventListener('click', () => {
-            const isHidden = mobileMenu.classList.contains('hidden');
-            if (isHidden) {
-                mobileMenu.classList.remove('hidden');
-                menuIconOpen.classList.add('hidden');
-                menuIconClose.classList.remove('hidden');
+                if (remainingSeconds <= 0) {
+                    clearInterval(timerInterval);
+                    showToast('Waktu Try Out habis! Menghitung skor Anda...');
+                    finishTryOut();
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(Math.max(0, remainingSeconds) / 60);
+            const secs = Math.max(0, remainingSeconds) % 60;
+            const formatted = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            const timerEl = document.getElementById('tryout-timer');
+            const timerBox = document.getElementById('tryout-timer-box');
+
+            timerEl.textContent = formatted;
+
+            if (remainingSeconds <= 60) {
+                timerBox.classList.remove('text-gold-400', 'border-gold-500/40');
+                timerBox.classList.add('text-rose-400', 'border-rose-500/60', 'animate-pulse');
             } else {
-                mobileMenu.classList.add('hidden');
-                menuIconOpen.classList.remove('hidden');
-                menuIconClose.classList.add('hidden');
-            }
-        });
-
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('.mobile-link').forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                menuIconOpen.classList.remove('hidden');
-                menuIconClose.classList.add('hidden');
-            });
-        });
-
-        // ---------------------------------------------------------------------
-        // FAQ Accordion Logic
-        // ---------------------------------------------------------------------
-        function toggleAccordion(button) {
-            const item = button.closest('.accordion-item');
-            const isCurrentlyActive = item.classList.contains('active');
-            
-            // Close all items first for clean single-open behavior
-            document.querySelectorAll('.accordion-item').forEach(el => {
-                el.classList.remove('active');
-            });
-
-            if (!isCurrentlyActive) {
-                item.classList.add('active');
+                timerBox.classList.add('text-gold-400', 'border-gold-500/40');
+                timerBox.classList.remove('text-rose-400', 'border-rose-500/60', 'animate-pulse');
             }
         }
 
-        // ---------------------------------------------------------------------
-        // WhatsApp Modal & Pre-filled Inquiry Logic
-        // ---------------------------------------------------------------------
-        // Replace with actual admin WhatsApp number (format: 628xxxxxxxxxx)
-        const ADMIN_WA_NUMBER = '6289525084045'; 
+        function renderTryOutQuestion() {
+            const quiz = tryOutBank[currentTryOutKey];
+            const qObj = quiz.questions[currentQuestionIndex];
+            const total = quiz.questions.length;
 
-        function openWhatsAppModal(programName) {
-            const modal = document.getElementById('wa-modal');
-            const input = document.getElementById('wa-program-input');
-            input.value = programName;
-            
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+            document.getElementById('tryout-question-number').textContent = `Soal ${currentQuestionIndex + 1} dari ${total}`;
+            document.getElementById('tryout-subtopic-badge').textContent = qObj.subtopic;
+            document.getElementById('tryout-question-text').textContent = qObj.question;
+
+            const optionLabels = ['A', 'B', 'C', 'D'];
+            const optionsHtml = qObj.options.map((optText, idx) => {
+                const isSelected = userAnswers[currentQuestionIndex] === idx;
+                const activeClasses = isSelected
+                    ? 'border-navy-900 bg-navy-900/5 ring-2 ring-navy-900/20'
+                    : 'border-slate-200 bg-white hover:border-gold-400 hover:bg-slate-50';
+                const badgeClasses = isSelected
+                    ? 'bg-navy-900 text-gold-400 border-navy-900'
+                    : 'bg-slate-100 text-slate-700 border-slate-200';
+
+                return `
+                    <button type="button" onclick="selectOption(${idx})" class="w-full text-left p-4 rounded-xl border transition-all flex items-start gap-3.5 cursor-pointer ${activeClasses}">
+                        <span class="w-7 h-7 rounded-lg border font-display font-extrabold text-xs flex items-center justify-center flex-shrink-0 mt-0.5 ${badgeClasses}">
+                            ${optionLabels[idx]}
+                        </span>
+                        <span class="text-sm sm:text-base text-slate-800 font-medium leading-snug">${optText}</span>
+                    </button>
+                `;
+            }).join('');
+
+            document.getElementById('tryout-options-container').innerHTML = optionsHtml;
+
+            // Update Prev / Next button states
+            document.getElementById('tryout-prev-btn').disabled = currentQuestionIndex === 0;
+            const nextBtn = document.getElementById('tryout-next-btn');
+            if (currentQuestionIndex === total - 1) {
+                nextBtn.innerHTML = `<span>Selesai Ujian</span><i data-lucide="check-circle" class="w-4 h-4"></i>`;
+                nextBtn.onclick = requestSubmitTryOut;
+            } else {
+                nextBtn.innerHTML = `<span>Selanjutnya</span><i data-lucide="chevron-right" class="w-4 h-4"></i>`;
+                nextBtn.onclick = nextQuestion;
+            }
+
+            renderNavigatorGrid();
+            lucide.createIcons();
         }
 
-        function closeWhatsAppModal() {
-            const modal = document.getElementById('wa-modal');
+        function selectOption(optionIdx) {
+            userAnswers[currentQuestionIndex] = optionIdx;
+            renderTryOutQuestion();
+        }
+
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderTryOutQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            const total = tryOutBank[currentTryOutKey].questions.length;
+            if (currentQuestionIndex < total - 1) {
+                currentQuestionIndex++;
+                renderTryOutQuestion();
+            }
+        }
+
+        function jumpToQuestion(idx) {
+            currentQuestionIndex = idx;
+            renderTryOutQuestion();
+        }
+
+        function renderNavigatorGrid() {
+            const total = tryOutBank[currentTryOutKey].questions.length;
+            const answeredCount = userAnswers.filter(ans => ans !== null).length;
+            document.getElementById('tryout-answered-count').textContent = `${answeredCount}/${total} Terjawab`;
+
+            const gridHtml = userAnswers.map((ans, idx) => {
+                let btnStyle = 'bg-white border-slate-300 text-slate-700 hover:border-navy-900';
+                if (idx === currentQuestionIndex) {
+                    btnStyle = 'bg-navy-900 border-navy-900 text-white ring-2 ring-gold-400';
+                } else if (ans !== null) {
+                    btnStyle = 'bg-emerald-600 border-emerald-600 text-white';
+                }
+
+                return `
+                    <button type="button" onclick="jumpToQuestion(${idx})" class="h-9 rounded-lg border font-display font-bold text-xs transition-all cursor-pointer ${btnStyle}">
+                        ${idx + 1}
+                    </button>
+                `;
+            }).join('');
+
+            document.getElementById('tryout-nav-grid').innerHTML = gridHtml;
+        }
+
+        function requestCloseTryOut() {
+            if (isTryOutFinished) {
+                forceCloseTryOut();
+                return;
+            }
+            document.getElementById('tryout-submit-confirm').classList.add('hidden');
+            document.getElementById('tryout-exit-confirm').classList.remove('hidden');
+        }
+
+        function cancelCloseTryOut() {
+            document.getElementById('tryout-exit-confirm').classList.add('hidden');
+        }
+
+        function forceCloseTryOut() {
+            clearInterval(timerInterval);
+            const modal = document.getElementById('tryout-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
 
-        // Close modal on outside backdrop click
-        document.getElementById('wa-modal').addEventListener('click', (e) => {
-            if (e.target.id === 'wa-modal') {
-                closeWhatsAppModal();
+        function requestSubmitTryOut() {
+            const unanswered = userAnswers.filter(ans => ans === null).length;
+            const warningEl = document.getElementById('tryout-submit-warning-text');
+
+            if (unanswered > 0) {
+                warningEl.textContent = `Masih ada ${unanswered} soal yang belum dijawab. Yakin ingin mengumpulkan sekarang?`;
+            } else {
+                warningEl.textContent = `Semua 10 soal sudah terjawab! Kumpulkan jawaban dan lihat hasil evaluasi sekarang?`;
             }
-        });
 
-        function buildWhatsAppMessage() {
-            const program = document.getElementById('wa-program-input').value;
-            const name = document.getElementById('wa-student-name').value.trim() || 'Calon Siswa';
-            const mode = document.getElementById('wa-mode-select').value;
-
-            return `Halo Admin *Utama Future Academy*,\n\nSaya *${name}* ingin berkonsultasi dan menanyakan informasi pendaftaran untuk:\n• *Program:* ${program}\n• *Metode Belajar:* ${mode}\n\nMohon info jadwal dan rincian biayanya. Terima kasih.`;
+            document.getElementById('tryout-exit-confirm').classList.add('hidden');
+            document.getElementById('tryout-submit-confirm').classList.remove('hidden');
         }
 
-        function submitWhatsAppForm(event) {
-            event.preventDefault();
-            const message = buildWhatsAppMessage();
-            const encodedMessage = encodeURIComponent(message);
-            const waUrl = `https://wa.me/${ADMIN_WA_NUMBER}?text=${encodedMessage}`;
-            
-            closeWhatsAppModal();
-            showToast('Membuka WhatsApp Admin Utama Future Academy...');
+        function cancelSubmitTryOut() {
+            document.getElementById('tryout-submit-confirm').classList.add('hidden');
+        }
+
+        function finishTryOut() {
+            clearInterval(timerInterval);
+            isTryOutFinished = true;
+
+            document.getElementById('tryout-exit-confirm').classList.add('hidden');
+            document.getElementById('tryout-submit-confirm').classList.add('hidden');
+            document.getElementById('tryout-exam-body').classList.add('hidden');
+            document.getElementById('tryout-timer-box').classList.add('hidden');
+            document.getElementById('tryout-result-body').classList.remove('hidden');
+
+            const quiz = tryOutBank[currentTryOutKey];
+            let correctCount = 0;
+
+            quiz.questions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.answer) {
+                    correctCount++;
+                }
+            });
+
+            const total = quiz.questions.length;
+            const wrongCount = total - correctCount;
+            const score = correctCount * 10;
+
+            lastTryOutResult = {
+                categoryTitle: quiz.title,
+                score,
+                correctCount,
+                total
+            };
+
+            document.getElementById('result-category-title').textContent = quiz.title;
+            document.getElementById('result-score-value').textContent = score;
+            document.getElementById('result-correct-count').textContent = correctCount;
+            document.getElementById('result-wrong-count').textContent = wrongCount;
+
+            let feedback = '';
+            if (score >= 80) {
+                feedback = 'Luar biasa! Pemahaman dasar dan ketepatan menjawabmu sudah sangat kompetitif. Pertahankan dan tingkatkan kecepatan simulasi CAT!';
+            } else if (score >= 60) {
+                feedback = 'Cukup baik! Kamu sudah menguasai sebagian besar konsep dasar, namun masih perlu latihan drilling kecepatan dan ketelitian pada beberapa sub-materi.';
+            } else {
+                feedback = 'Terus semangat! Hasil ini adalah pemetaan awal yang bagus untuk mengetahui materi mana saja yang perlu diperkuat bersama mentor kami.';
+            }
+            document.getElementById('result-feedback-text').textContent = feedback;
+
+            // Render detailed answer review
+            const optionLabels = ['A', 'B', 'C', 'D'];
+            const reviewHtml = quiz.questions.map((q, idx) => {
+                const userAnsIdx = userAnswers[idx];
+                const isCorrect = userAnsIdx === q.answer;
+                const statusBadge = isCorrect
+                    ? '<span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">Benar (+10)</span>'
+                    : '<span class="px-2.5 py-1 rounded-md bg-rose-100 text-rose-800 text-xs font-bold">Kurang Tepat</span>';
+
+                const userAnsText = userAnsIdx !== null
+                    ? `${optionLabels[userAnsIdx]}. ${q.options[userAnsIdx]}`
+                    : 'Tidak dijawab';
+                const correctAnsText = `${optionLabels[q.answer]}. ${q.options[q.answer]}`;
+
+                return `
+                    <div class="p-5 rounded-2xl border ${isCorrect ? 'border-emerald-200 bg-emerald-50/30' : 'border-rose-200 bg-rose-50/30'}">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                            <span class="font-display font-bold text-sm text-navy-900">Nomor ${idx + 1} • ${q.subtopic}</span>
+                            ${statusBadge}
+                        </div>
+                        <p class="text-sm text-slate-800 font-medium mb-3">${q.question}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs mb-3">
+                            <div class="p-2.5 rounded-lg bg-white border border-slate-200">
+                                <span class="text-slate-500 block">Jawaban Kamu:</span>
+                                <span class="font-bold ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}">${userAnsText}</span>
+                            </div>
+                            <div class="p-2.5 rounded-lg bg-white border border-slate-200">
+                                <span class="text-slate-500 block">Kunci Jawaban Benar:</span>
+                                <span class="font-bold text-navy-900">${correctAnsText}</span>
+                            </div>
+                        </div>
+                        <div class="p-3 rounded-xl bg-navy-900/5 text-xs text-slate-700 leading-relaxed">
+                            <strong class="text-navy-900">Pembahasan:</strong> ${q.explanation}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('result-explanations-list').innerHTML = reviewHtml;
+            lucide.createIcons();
+        }
+
+        function retakeCurrentTryOut() {
+            if (currentTryOutKey) {
+                startTryOut(currentTryOutKey);
+            }
+        }
+
+        function consultTryOutResultWA() {
+            if (!lastTryOutResult) return;
+            const msg = `Halo Admin *Utama Future Academy*,\n\nSaya baru saja menyelesaikan *Try Out Gratis (CAT Online)* di website dengan hasil berikut:\n• *Kategori:* ${lastTryOutResult.categoryTitle}\n• *Skor Akhir:* ${lastTryOutResult.score} / 100 (${lastTryOutResult.correctCount} dari ${lastTryOutResult.total} soal benar)\n\nSaya ingin berkonsultasi mengenai evaluasi hasil try out ini dan rekomendasi program belajar yang sesuai. Terima kasih.`;
+            const encoded = encodeURIComponent(msg);
+            const waUrl = `https://wa.me/${ADMIN_WA_NUMBER}?text=${encoded}`;
             window.open(waUrl, '_blank', 'noopener,noreferrer');
         }
 
